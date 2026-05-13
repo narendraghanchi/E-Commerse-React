@@ -1,0 +1,113 @@
+.cart_item{
+    width: 90%;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+
+.cart_item hr{
+    margin-top: 10px;
+}
+.cart_format_main{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.2fr 1.2fr 1.2fr 1.2fr;
+    margin: auto;
+    font-weight: 700;
+}
+.cartitem_format{
+       width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.2fr 1.2fr 1.2fr 1.2fr;
+    margin: auto;
+  
+    font-family: sans-serif;
+     font-family: sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+}
+.cartitem_format img{
+    height: 50px;
+    width: 50px;
+}
+
+.cartitem-quantity{
+    height: 30px;
+    width: 40px;
+    border: none;
+    background-color: white;
+    border: 1px solid grey;
+}
+
+
+.total-amout{
+    width: 90%;
+    display: flex;
+    gap: 160px;
+    margin: auto;
+}
+
+.total{
+    width: 50%;
+}
+
+.total h3{
+    margin-top: 40px;
+    font-size: 30px;
+    font-family: sans-serif;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.duo{
+    width: 100%;
+    display: flex;
+   justify-content: space-between;
+    margin-top: 15px;
+    padding-bottom: 10px;
+   border-bottom: 2px solid rgb(210, 205, 205);
+}
+
+.main-block{
+    font-weight: 800;
+    font-family: sans-serif;
+}
+
+.left-promocode{
+    margin-top: 100px;
+}
+
+.left-promocode p{
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.promocode{
+    margin-top: 10px;
+    display: flex;
+}
+
+.promocode input{
+
+    height: 35px;
+    width: 230px;
+    padding: 10px 10px;
+    background-color: rgb(224, 223, 223);
+    border: none;
+    outline: none;
+}
+
+.promocode button{
+    width: 80px;
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 10px 5px;
+
+}
+

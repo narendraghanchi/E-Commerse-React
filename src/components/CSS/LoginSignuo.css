@@ -1,0 +1,80 @@
+.login_page{
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: rgb(227, 195, 201);
+ height: 560px;
+}
+
+.login_con{
+    margin-top: 60px;
+    height: 460px;
+    width: 460px;
+    background-color: white;
+    border-radius: 2px;
+    
+}
+
+.login_con h3{
+    font-size: 30px;
+    margin-top: 30px;
+    margin-left: 22px;
+    font-family: sans-serif;
+    font-weight: 700;
+}
+
+.input{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.input input{
+    width: 370px;
+    border: none;
+    height: 50px;
+    font-size: 16px;
+    margin: auto;
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.btn {
+    width: 370px;
+    margin: auto;
+}
+.btn button{
+    border: none;
+    font-size: 20px;
+    width: 370px;
+    margin: auto;
+    margin-top: 30px;
+    background-color: red;
+    color: aliceblue;
+    padding: 12px 23px;
+    border-radius: 2px;
+
+}
+
+.pp{
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.pp h5{
+    color: rgb(0, 140, 255);
+    font-size: 20px;
+}
+
+.cheackbox{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 5px;
+}

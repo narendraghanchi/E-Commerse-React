@@ -1,0 +1,45 @@
+.offer_main{
+    margin-top: 20px;
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    
+    gap: 50px;
+     margin-left: 30px;
+     margin-right: 30px;
+    background: linear-gradient(180deg,#b9dcdf,#9ac0a522 60%);
+
+}
+
+.offer_left{
+    margin-top: 50px;
+    margin-left: 30px;
+
+}
+
+.offer_left h3{
+    font-size: 60px;
+    font-weight: 600;
+    font-family: sans-serif;
+
+}
+
+.offer_left p{
+    margin-top: 20px;
+      font-size: 20px;
+}
+
+.offer_left button{
+    margin-top: 20px;
+    width: 170px;
+    height: 40px;
+    color: wheat;
+    background-color: red;
+   
+    border: none;
+    border-radius: 30px;
+}
+
+.offer_right img{
+    height: 400px;
+}

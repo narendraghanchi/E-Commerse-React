@@ -1,0 +1,57 @@
+.hero{
+    background: linear-gradient(180deg,#fde1ff,#e1ffea22 60%);
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+}
+
+.hero_left{
+    margin-top: 50px;
+    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.hero_left_duo{
+    display: flex;
+    
+    align-items: center;
+}
+.hero_left_duo img{
+    width: 80px;
+}
+.hero_left h2{
+    font-size: 60px;
+    font-family: sans-serif;
+    font-weight: 700;
+}
+
+.hero_left_foot{
+   
+}
+
+.hero_left_foot button{
+    position: absolute;
+    margin-top: 30px;
+ display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    gap: 5px;
+    background-color: rgb(222, 56, 56);
+    
+}
+
+.hero_left_foot button:hover{
+    background-color: rgb(231, 121, 121);
+}
+
+.hero_right img{
+    height: 420px;
+    background-size: cover;
+    margin-right: 90px;
+}

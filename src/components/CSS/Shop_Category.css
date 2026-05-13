@@ -1,0 +1,27 @@
+.Shop_category{
+    margin-top: 30px;
+}
+
+.header_imh img{
+    width: 100%;
+    display: block;
+    background-color: rgb(147, 222, 222);
+} 
+
+
+.category_detail{
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    margin-top: 20px;
+    margin: 10px 50px;
+}
+
+.cetegory_icon{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 20px;
+    width: 80%;
+    margin: auto;
+    margin-top: 30px;
+}

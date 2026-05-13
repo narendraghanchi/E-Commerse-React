@@ -1,0 +1,17 @@
+.breadcom{
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 630px;
+}
+
+.breadcom p{
+    display: flex;
+    justify-content: flex-start;
+    font-size: 16px;
+}
+
+.breadcom img{
+    width: 10px;
+}

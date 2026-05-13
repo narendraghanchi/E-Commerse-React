@@ -1,0 +1,34 @@
+.new_collectionmain{
+    display: flex;
+   
+      flex-direction: column;
+   
+  
+    align-items: center;
+    gap: 10px;
+    
+    
+}
+
+.new_collectionmain h3{
+    margin-top: 30px;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: sans-serif;
+}
+
+.new_collectionmain hr{
+    height: 4px;
+    background-color: rgb(222, 21, 21);
+    border-radius: 100px;
+    margin-top: 5px;
+    border-radius: 50%;
+}
+
+.new_col_item{
+   margin: 0px 150px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 50px;
+    gap: 30px 4px;
+}
